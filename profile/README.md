@@ -38,18 +38,12 @@ Authorized channel partner for Dell, HPE, Microsoft, Fortinet, Hikvision, VMware
   <img alt="Dell · HPE · Microsoft · Fortinet · Hikvision · VMware · Kaspersky" src="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/partners-light.svg" width="100%">
 </picture>
 
-## Get in touch
+## Find us
 
-| | |
-| --- | --- |
-| **Website** | [ahdco.co](https://ahdco.co) |
-| **Email** | [info@ahdco.co](mailto:info@ahdco.co) |
-| **Headquarters** | Sulaymaniyah, Kurdistan Region, Iraq |
-
-<a href="https://www.google.com/maps/search/?api=1&query=Sulaymaniyah%2C%20Kurdistan%20Region%2C%20Iraq">
+<a href="https://www.google.com/maps/dir/?api=1&destination=35.556525%2C45.430697">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/location-dark.svg">
-    <img alt="Map: headquarters in Sulaymaniyah, Kurdistan Region, Iraq" src="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/location-light.svg" width="100%">
+    <img alt="Map: headquarters at Qaiwan Towers, Office 1301, Sulaymaniyah, Kurdistan Region, Iraq · ahdco.co · info@ahdco.co" src="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/location-light.svg" width="100%">
   </picture>
 </a>
 
