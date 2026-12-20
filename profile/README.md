@@ -1,38 +1,58 @@
 <div align="center">
 
-# AHD AL JADEED Company
+<a href="https://ahdco.co">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/header-dark.svg">
+    <img alt="AHD AL JADEED Company: IT solutions, software, networks, data centers, cloud, CCTV and drones. Sulaymaniyah, Kurdistan Region, Iraq." src="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/header-light.svg" width="100%">
+  </picture>
+</a>
 
-**IT Solutions · Software Development · Electronics · Electrical & CCTV Systems**
+<br><br>
 
-[![Website](https://img.shields.io/badge/Website-ahdco.co-0A66C2?style=flat-square)](https://ahdco.co)
-[![Email](https://img.shields.io/badge/Email-info%40ahdco.co-555555?style=flat-square)](mailto:info@ahdco.co)
-[![Location](https://img.shields.io/badge/Sulaymaniyah-Kurdistan%20Region%2C%20Iraq-2E7D32?style=flat-square)](https://ahdco.co)
+[![Website](https://img.shields.io/badge/ahdco.co-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahdco.co)
+[![Email](https://img.shields.io/badge/info%40ahdco.co-0284c7?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:info@ahdco.co)
+[![Location](https://img.shields.io/badge/Sulaymaniyah%2C%20Kurdistan%20Region-0f2a44?style=for-the-badge&logo=googlemaps&logoColor=white)](https://ahdco.co)
+
+<br>
+
+**AHDCO delivers technology to organizations across Iraq and the Kurdistan Region,**<br>
+from enterprise software to IT infrastructure, surveillance and industrial electronics.
 
 </div>
 
----
-
-AHDCO delivers technology services to organizations across Iraq and the Kurdistan Region, from enterprise software to IT infrastructure, surveillance, and industrial electronics.
+<br>
 
 ## What we do
 
-| Area | Focus |
-| --- | --- |
-| **Software Development** | ERP and HRMS systems, custom business applications, web and mobile platforms |
-| **Network Infrastructure** | Enterprise network design and deployment |
-| **Data Centers** | Data center design and solutions |
-| **Cloud & Virtualization** | Cloud services and virtualized environments |
-| **Surveillance & CCTV** | Camera and monitoring systems |
-| **Drone Applications** | DJI-based mapping, surveying, and infrastructure inspection |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/services-dark.svg">
+  <img alt="Software development (ERP and HRMS systems, custom web and mobile apps) · Network infrastructure · Data centers · Cloud and virtualization · Surveillance and CCTV · Drone applications (DJI mapping, surveying and inspection)" src="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/services-light.svg" width="100%">
+</picture>
 
 ## Partners
 
-Authorized channel partner for Dell, HPE, Microsoft, Fortinet, Hikvision, VMware, Kaspersky, and other global technology brands.
+Authorized channel partner for Dell, HPE, Microsoft, Fortinet, Hikvision, VMware, Kaspersky and other global technology brands.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/partners-dark.svg">
+  <img alt="Dell · HPE · Microsoft · Fortinet · Hikvision · VMware · Kaspersky" src="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/partners-light.svg" width="100%">
+</picture>
 
 ## Get in touch
 
-- Website: [ahdco.co](https://ahdco.co)
-- Email: [info@ahdco.co](mailto:info@ahdco.co)
-- Headquarters: Sulaymaniyah, Kurdistan Region, Iraq
+| | |
+| --- | --- |
+| **Website** | [ahdco.co](https://ahdco.co) |
+| **Email** | [info@ahdco.co](mailto:info@ahdco.co) |
+| **Headquarters** | Sulaymaniyah, Kurdistan Region, Iraq |
 
-<sub>Established 2023 · Registration No. 9483</sub>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/footer-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/Ahd-Aljadeed/.github/main/profile/assets/footer-light.svg" width="100%">
+</picture>
+
+<sub>AHD AL JADEED Company · Established 2023 · Registration No. 9483</sub>
+
+</div>

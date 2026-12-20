@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="AHDCO">
+<defs><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".2" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="m"><rect width="1200" height="120" fill="url(#edge)"/></mask></defs>
+<style>
+  .w1{animation:w 9s linear infinite} .w2{animation:w 13s linear infinite reverse} .w3{animation:w 17s linear infinite}
+  @keyframes w{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g mask="url(#m)" fill="none" stroke="url(#acc)" stroke-linecap="round">
+  <path class="w1" d="M0 60 Q50 46 100 60 T200 60 Q250 46 300 60 T400 60 Q450 46 500 60 T600 60 Q650 46 700 60 T800 60 Q850 46 900 60 T1000 60 Q1050 46 1100 60 T1200 60 Q1250 46 1300 60 T1400 60 Q1450 46 1500 60 T1600 60 Q1650 46 1700 60 T1800 60 Q1850 46 1900 60 T2000 60 Q2050 46 2100 60 T2200 60 Q2250 46 2300 60 T2400 60" stroke-width="2.5" opacity=".9"/>
+  <path class="w2" d="M0 60 Q50 70 100 60 T200 60 Q250 70 300 60 T400 60 Q450 70 500 60 T600 60 Q650 70 700 60 T800 60 Q850 70 900 60 T1000 60 Q1050 70 1100 60 T1200 60 Q1250 70 1300 60 T1400 60 Q1450 70 1500 60 T1600 60 Q1650 70 1700 60 T1800 60 Q1850 70 1900 60 T2000 60 Q2050 70 2100 60 T2200 60 Q2250 70 2300 60 T2400 60" stroke-width="1.5" opacity=".5"/>
+  <path class="w3" d="M0 60 Q50 40 100 60 T200 60 Q250 40 300 60 T400 60 Q450 40 500 60 T600 60 Q650 40 700 60 T800 60 Q850 40 900 60 T1000 60 Q1050 40 1100 60 T1200 60 Q1250 40 1300 60 T1400 60 Q1450 40 1500 60 T1600 60 Q1650 40 1700 60 T1800 60 Q1850 40 1900 60 T2000 60 Q2050 40 2100 60 T2200 60 Q2250 40 2300 60 T2400 60" stroke-width="1" opacity=".3"/>
+</g>
+</svg>

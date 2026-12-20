@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="Authorized partner of Dell, HPE, Microsoft, Fortinet, Hikvision, VMware, Kaspersky, and other global technology brands.">
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0284c7"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <mask id="m"><rect width="1200" height="96" fill="url(#edge)"/></mask>
+</defs>
+<style>
+  text{font-family:'Segoe UI', 'Inter', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;font-size:24px;font-weight:700;letter-spacing:1px;fill:#557089}
+  .belt{animation:belt 28s linear infinite}
+  @keyframes belt{to{transform:translateX(-1330px)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="1199" height="95" rx="18" fill="#ffffff" stroke="#d6e3f0"/>
+<g mask="url(#m)"><g class="belt"><text x="95" y="57" text-anchor="middle">Dell</text><circle cx="190" cy="50" r="3" fill="url(#acc)"/><text x="285" y="57" text-anchor="middle">HPE</text><circle cx="380" cy="50" r="3" fill="url(#acc)"/><text x="475" y="57" text-anchor="middle">Microsoft</text><circle cx="570" cy="50" r="3" fill="url(#acc)"/><text x="665" y="57" text-anchor="middle">Fortinet</text><circle cx="760" cy="50" r="3" fill="url(#acc)"/><text x="855" y="57" text-anchor="middle">Hikvision</text><circle cx="950" cy="50" r="3" fill="url(#acc)"/><text x="1045" y="57" text-anchor="middle">VMware</text><circle cx="1140" cy="50" r="3" fill="url(#acc)"/><text x="1235" y="57" text-anchor="middle">Kaspersky</text><circle cx="1330" cy="50" r="3" fill="url(#acc)"/><text x="1425" y="57" text-anchor="middle">Dell</text><circle cx="1520" cy="50" r="3" fill="url(#acc)"/><text x="1615" y="57" text-anchor="middle">HPE</text><circle cx="1710" cy="50" r="3" fill="url(#acc)"/><text x="1805" y="57" text-anchor="middle">Microsoft</text><circle cx="1900" cy="50" r="3" fill="url(#acc)"/><text x="1995" y="57" text-anchor="middle">Fortinet</text><circle cx="2090" cy="50" r="3" fill="url(#acc)"/><text x="2185" y="57" text-anchor="middle">Hikvision</text><circle cx="2280" cy="50" r="3" fill="url(#acc)"/><text x="2375" y="57" text-anchor="middle">VMware</text><circle cx="2470" cy="50" r="3" fill="url(#acc)"/><text x="2565" y="57" text-anchor="middle">Kaspersky</text><circle cx="2660" cy="50" r="3" fill="url(#acc)"/><text x="2755" y="57" text-anchor="middle">Dell</text><circle cx="2850" cy="50" r="3" fill="url(#acc)"/><text x="2945" y="57" text-anchor="middle">HPE</text><circle cx="3040" cy="50" r="3" fill="url(#acc)"/><text x="3135" y="57" text-anchor="middle">Microsoft</text><circle cx="3230" cy="50" r="3" fill="url(#acc)"/><text x="3325" y="57" text-anchor="middle">Fortinet</text><circle cx="3420" cy="50" r="3" fill="url(#acc)"/><text x="3515" y="57" text-anchor="middle">Hikvision</text><circle cx="3610" cy="50" r="3" fill="url(#acc)"/><text x="3705" y="57" text-anchor="middle">VMware</text><circle cx="3800" cy="50" r="3" fill="url(#acc)"/><text x="3895" y="57" text-anchor="middle">Kaspersky</text><circle cx="3990" cy="50" r="3" fill="url(#acc)"/></g></g>
+</svg>
